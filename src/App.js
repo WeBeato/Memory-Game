@@ -3,12 +3,12 @@ import './App.css';
 import SingleCard from './components/SingleCard';
 
 const cardImages = [
-  { "src": "/image/helmet-1.png" },
-  { "src": "/image/potion-1.png" },
-  { "src": "/image/ring-1.png" },
-  { "src": "/image/scroll-1.png" },
-  { "src": "/image/shield-1.png" },
-  { "src": "/image/sword-1.png" }
+  { "src": "/image/helmet-1.png", matched: false },
+  { "src": "/image/potion-1.png", matched: false },
+  { "src": "/image/ring-1.png", matched: false },
+  { "src": "/image/scroll-1.png", matched: false },
+  { "src": "/image/shield-1.png", matched: false },
+  { "src": "/image/sword-1.png", matched: false }
 ];
 
 function App() {
@@ -36,14 +36,23 @@ function App() {
   useEffect(() => {
     if (choiceOne && choiceTwo) {
       if (choiceOne.src === choiceTwo.src) {
-        console.log("Match");
+        setCards(prevCards => {
+          return prevCards.map(card => {
+            if (card.src === choiceOne.src) {
+              return { ...card, matched: true };
+            } else {
+              return card;
+            }
+          });
+        });
         resetTurn();
       } else {
-        console.log("Not Match");
         resetTurn();
       }
     }
   }, [choiceOne, choiceTwo]);
+
+  console.log(cards);
 
   // reset choices and increase turn
   const resetTurn = () => {
