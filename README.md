@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+# 🧠 Memory Card Game (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and interactive *Memory Card Game* built with *React*.
+The goal of the game is to find all matching card pairs with the minimum number of moves.
 
-## Available Scripts
+## 🎮 Features
 
-In the project directory, you can run:
+- Built with *React*
+- State management using *useState*
+- Random card shuffle
+- Matching logic for cards
+- Move counter
+- Game reset functionality
 
-### `npm start`
+## 📦 Prerequisites
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Make sure you have the following installed on your system:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Node.js
+- npm 
 
-### `npm test`
+Check versions:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```Bash
+node -v
+npm -v
+```
 
-### `npm run build`
+## ▶️ Getting Started (Run Locally)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1️⃣ *Clone the repository*
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```Bash
+git clone https://github.com/WeBeato/Memory-Game.git
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2️⃣ *Navigate to the project directory*
 
-### `npm run eject`
+```Bash
+cd Memory-Game
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3️⃣ *Install dependencies*
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```Bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+4️⃣ *Start the development server*
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```Bash
+npm start
+```
 
-## Learn More
+The app will run at:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```http://localhost:3000```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🧩 How to Play
+1. Click on a card to flip it.
+2. Click on another card to find its matching pair.
+3. If the cards match, they stay open.
+4. If they don’t match, they flip back.
+5. Try to match all cards with the fewest moves possible.
