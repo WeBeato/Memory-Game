@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './App.css';
+import SingleCard from './components/SingleCard';
 
 const cardImages = [
   { "src": "/image/helmet-1.png" },
@@ -16,7 +17,7 @@ function App() {
   const shuffleCards = () => {
     const shuffledCards = [...cardImages, ...cardImages]
       .sort(() => Math.random() - 0.5)
-      .map((card) => ({ ...card, id: Math.random().toFixed(3) * 1000 }));
+      .map((card) => ({ ...card, id: Math.random() }));
 
 
     setCards(shuffledCards);
@@ -32,12 +33,7 @@ function App() {
 
       <div className="card-grid">
         {cards.map(card => (
-          <div className='card' key={card.id}>
-            <div>
-              <img className='front' src={card.src} alt="card front" />
-              <img className='back' src="image/cover.png" alt="card back" />
-            </div>
-          </div>
+          <SingleCard key={card.id} card={card} />
         ))}
       </div>
     </div>
