@@ -71,6 +71,7 @@ function App() {
     <div className="App">
       <h1>Memory Game</h1>
       <button onClick={shuffleCards}>New Game</button>
+      <p>Turns: {turns}</p>
 
       <div className="card-grid">
         {cards.map(card => (
@@ -83,7 +84,6 @@ function App() {
           />
         ))}
       </div>
-      <p>Turns: {turns}</p>
     </div>
   );
 }
